@@ -1,3 +1,0 @@
-C:/GameEngine/build-dir/CMakeFiles/helloworld.dir
-C:/GameEngine/build-dir/CMakeFiles/ALL_BUILD.dir
-C:/GameEngine/build-dir/CMakeFiles/ZERO_CHECK.dir

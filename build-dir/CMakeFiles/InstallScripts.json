@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/GameEngine/build-dir/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
